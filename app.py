@@ -220,14 +220,14 @@ def main():
     with chart_right:
         st.subheader("The booking being scored")
         summary = {
-            "Hotel": booking["hotel"],
+            "Hotel": str(booking["hotel"]),
             "Lead time": f"{booking['lead_time']} days",
             "Arrival": f"{booking['arrival_date_month']} {booking['arrival_date_year']}",
-            "Nights": booking["stays_in_weekend_nights"] + booking["stays_in_week_nights"],
-            "Guests": booking["adults"] + booking["children"] + booking["babies"],
+            "Nights": str(booking["stays_in_weekend_nights"] + booking["stays_in_week_nights"]),
+            "Guests": str(booking["adults"] + booking["children"] + booking["babies"]),
             "ADR": f"{booking['adr']:.2f}",
-            "Deposit": booking["deposit_type"],
-            "Segment": booking["market_segment"],
+            "Deposit": str(booking["deposit_type"]),
+            "Segment": str(booking["market_segment"]),
         }
         st.table(pd.DataFrame({"field": list(summary), "value": list(summary.values())}))
 
