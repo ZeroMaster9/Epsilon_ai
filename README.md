@@ -6,7 +6,7 @@ A city hotel and a resort hotel lose money every time a guest cancels. This proj
 actually predicts a cancellation, builds a model that flags risky bookings, and serves that model
 in a web app.
 
-**Live app:** _the Streamlit Community Cloud link is added here once the app is published._
+**Live app:** [https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/](https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/)
 
 ---
 
