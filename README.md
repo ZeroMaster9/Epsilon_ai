@@ -1,6 +1,6 @@
 # Hotel Booking Cancellation Prediction
 
-Epsilon AI - Data Science final project by **Ahmed Ramy** ([@ZeroMaster9](https://github.com/ZeroMaster9)).
+Epsilon AI - Data Science final project by [@ZeroMaster9](https://github.com/ZeroMaster9).
 
 A city hotel and a resort hotel lose money every time a guest cancels. This project finds what
 actually predicts a cancellation, builds a model that flags risky bookings, and serves that model
